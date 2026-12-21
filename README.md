@@ -95,7 +95,7 @@ Ask for what you want: a 10-second product video from a photo, a poster with you
 
 ## Models
 
-- Video: Seedance 2.5, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 mini, HappyWan, Kling 4.5 Preview, Kling 4.5 Preview Unlock
+- Video: Seedance 2.6, Seedance 2.5, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 mini, HappyWan, Kling 4.5 Preview, Kling 4.5 Preview Unlock
 - Images: Seedream 5.5, Nano Banana 3, Nano Banana 2.1, Nano Banana 2, GPT-Image 2.6 Sunburst, GPT-Image 2.6 Flare
 
 ## FAQ

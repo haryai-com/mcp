@@ -95,7 +95,7 @@ gemini mcp add --transport http haryai https://haryai.com/api/mcp
 
 ## 模型
 
-- 视频: Seedance 2.6, Seedance 2.5, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 mini, HappyWan, Kling 4.5 Preview, Kling 4.5 Preview Unlock
+- 视频: Seedance 2.6, Seedance 2.5, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 mini, HappyWan, Wan 3.0, Kling 4.5 Preview, Kling 4.5 Preview Unlock
 - 图片: Seedream 5.5, Nano Banana 3, Nano Banana 2.1, Nano Banana 2, GPT-Image 2.6 Sunburst, GPT-Image 2.6 Flare
 
 ## 常见问题

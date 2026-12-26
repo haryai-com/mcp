@@ -92,6 +92,8 @@ gemini mcp add --transport http haryai https://haryai.com/api/mcp
 - `upload_reference`: For agents with a shell: a URL to PUT a local image, video or audio file to (curl -X PUT -H 'content-type: <type>' --data-binary @file '<put>'), then use the returned url as a reference.
 - `time_script`: How long a voiceover or dialogue takes to say, split at sentence ends into clips no longer than clip_seconds. Free. Use it to choose a video's length before quoting. Pauses and acting take longer.
 - `split_image`: Cuts one image made of panels (a contact sheet, a 3 x 3 grid from create_image) into separate images at the gaps between panels, and returns their URLs, left to right and top to bottom. Free. Each can be a create_video first frame.
+- `fit_image`: Puts an image into another shape and returns its URL: cropped, or whole with black bars or with its own blurred edges. Free. Use it to make a first frame match the video's aspect ratio (1920 x 1080, 1080 x 1920 and so on). To have the model paint what's missing instead, use create_image.
+- `safe_zone`: Shows a 9:16 frame with the areas the app's buttons and captions cover painted orange, so you can see which faces, text or products would be hidden. The margins are the platforms' own numbers for ads, in pixels of 1080 x 1920. Free.
 - `color_palette`: The main colors of an image with hex codes and names, and a sentence to repeat in every shot's prompt so the shots match. Free.
 - `storyboard_link`: A link that opens the shot list as a storyboard the user can edit and download as PDF or PNG. Free. Give it to the user to approve before making a video with several shots. Changes the user makes there don't come back here: ask for them.
 - `get_account`: The account's email and balance in USD.

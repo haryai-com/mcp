@@ -90,6 +90,10 @@ gemini mcp add --transport http haryai https://haryai.com/api/mcp
 - `create_video`: Starts a video and returns its id at once; it takes minutes, so call get_video until it's done. Charged to the balance. Refuses if the price is over max_cost_usd. References: up to two images as the first and last frame, or (reference mode) images, videos and audio the model should follow.
 - `get_video`: A video's status; when it's done, the link to the file (kept 30 days).
 - `upload_reference`: For agents with a shell: a URL to PUT a local image, video or audio file to (curl -X PUT -H 'content-type: <type>' --data-binary @file '<put>'), then use the returned url as a reference.
+- `time_script`: How long a voiceover or dialogue takes to say, split at sentence ends into clips no longer than clip_seconds. Free. Use it to choose a video's length before quoting. Pauses and acting take longer.
+- `split_image`: Cuts one image made of panels (a contact sheet, a 3 x 3 grid from create_image) into separate images at the gaps between panels, and returns their URLs, left to right and top to bottom. Free. Each can be a create_video first frame.
+- `color_palette`: The main colors of an image with hex codes and names, and a sentence to repeat in every shot's prompt so the shots match. Free.
+- `storyboard_link`: A link that opens the shot list as a storyboard the user can edit and download as PDF or PNG. Free. Give it to the user to approve before making a video with several shots. Changes the user makes there don't come back here: ask for them.
 - `get_account`: The account's email and balance in USD.
 - `top_up`: A payment link (Stripe, valid 24 hours) for the user to add balance. Give the link to the user; don't open it yourself.
 

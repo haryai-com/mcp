@@ -1,5 +1,7 @@
 # HaryAI MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-haryai-com-mcp-f0a8130d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-haryai-com-mcp-f0a8130d)
+
 Add one address to Claude, ChatGPT or your coding agent, sign in with your HaryAI account, and ask for videos and images in plain words. Up to 67% off the official price, paid from your balance.
 
 中文说明见 [README.zh-CN.md](README.zh-CN.md)。

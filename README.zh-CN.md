@@ -1,5 +1,7 @@
 # HaryAI MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-haryai-com-mcp-f0a8130d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-haryai-com-mcp-f0a8130d)
+
 在 Claude、ChatGPT 或编程 Agent 里加一个地址，用 HaryAI 账户登录，之后直接用平常的话让它生成视频和图片。官方价 33 折起，费用从余额里扣。
 
 English: [README.md](README.md).
